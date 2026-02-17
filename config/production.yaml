@@ -1,0 +1,44 @@
+# 生产环境配置文件
+production:
+  # LLM配置
+  llm:
+    provider: "mock"  # mock | local | openai
+    model_name: "qwen3-32b-mock"
+    temperature: 0.3
+    max_tokens: 2000
+    mock_mode: true
+  
+  # 文档解析配置
+  document_parser:
+    chunk_size: 1000
+    chunk_overlap: 200
+    supported_formats: [".txt", ".pdf", ".docx", ".md"]
+  
+  # 系统配置
+  system:
+    log_level: "INFO"
+    enable_cache: true
+    cache_ttl: 3600
+    max_concurrent_requests: 10
+  
+  # 招聘工作流配置
+  workflow:
+    match_threshold: 0.7
+    enable_bias_detection: true
+    human_review_required: 0.8  # 匹配度超过80%需要人工审核
+  
+  # 前端配置
+  frontend:
+    title: "AI招聘代理系统"
+    theme: "professional"
+    enable_feedback: true
+
+# 可切换到真实模型的配置模板
+development_with_real_model:
+  llm:
+    provider: "local"
+    model_name: "qwen3-32b_awq"
+    temperature: 0.3
+    max_tokens: 2000
+    mock_mode: false
+    model_path: "/root/lanyun-tmp/ai-recruiting-agent/models/qwen3-32b_awq"

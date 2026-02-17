@@ -1,0 +1,38 @@
+# Core dependencies
+streamlit>=1.54.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+transformers>=5.1.0
+torch>=2.7.0
+safetensors>=0.7.0
+tokenizers>=0.22.0
+accelerate>=1.12.0
+
+# Data processing and utilities
+pandas>=2.3.0
+numpy>=2.3.0
+pydantic>=2.12.0
+pydantic-settings>=2.12.0
+python-dotenv>=1.0.0
+
+# Database and storage
+redis>=7.1.0
+
+# Document processing
+unstructured>=0.18.0
+pypdf>=6.7.0
+pdf2image>=1.17.0
+python-docx>=1.2.0
+
+# Audio processing
+openai-whisper>=20250625
+
+# Visualization
+plotly>=6.5.0
+
+# Utilities
+tqdm>=4.67.0
+requests>=2.32.0
+validators>=0.35.0
+python-dateutil>=2.9.0
